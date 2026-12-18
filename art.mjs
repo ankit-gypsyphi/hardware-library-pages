@@ -1173,6 +1173,66 @@ register({
     acCircle(91+col*7+row%2*3,72+row*8,1.8,'#5a6971','none')).join('')).join('')}`,-17),
 });
 
+// ---- site/art/seeed-xiao-grove.mjs
+// Symbolic product views. Connectors and controls are illustrative.
+
+const groveSocket=(x,y)=>elRect(x,y,32,24,'#f6f4e9',2,'#8f9caa')+
+ elRect(x+4,y+4,24,14,'#c7c7b8',1,'#afafa1')+
+ [7,13,19,25].map(n=>elRect(x+n,y+9,2,6,'#fff7cc',0,'none')).join('');
+const seeedLabel=(x,y,s)=>wsText(x,y,s,9,'#fafafa','text-anchor="middle" font-weight="bold"');
+const groveBoard=(x,y,w,h)=>elRect(x,y,w,h,'#194f77',5,'#123952',1.5)+
+ [y,y+h].map(c=>elCircle(x+w/2,c,7,'#194f77')+elCircle(x+w/2,c,3,'#faf7ee','#d7bc78',2)).join('');
+const seeedChip=(x,y)=>elPads(x,y,4,7)+elPads(x,y+21,4,7)+elRect(x-1,y+4,29,21,'#202a34',2)+elCircle(x+4,y+9,1.5,'#aaa');
+const seeedScreen=()=>elPath('M98 94l10-10 9 5 13-21 10 8','#51d6b4',3)+elPath('M98 104h30','#72a5dc',3);
+register({
+ 'seeed-xiao-grove--ips-touch-147':['seeedTallTouch',{}],
+ 'seeed-xiao-grove--grove-base':['seeedBase',{}],
+ 'seeed-xiao-grove--oled-expansion':['seeedBase',{oled:true}],
+ 'seeed-xiao-grove--pn532':['groveNfc',{}],
+ 'seeed-xiao-grove--ir-receiver':['groveInfrared',{}],
+ 'seeed-xiao-grove--five-way':['groveNavigation',{}],
+ 'seeed-xiao-grove--line-finder':['groveLine',{}],
+ 'seeed-xiao-grove--ir-emitter':['groveInfrared',{emit:true}],
+ 'seeed-xiao-grove--soil-moisture':['groveProbe',{}],
+ 'seeed-xiao-grove--ads1115':['groveAdc',{}],
+ 'seeed-xiao-grove--round-display':['seeedRoundTouch',{}],
+ 'seeed-xiao-grove--rod-antenna':['seeedRod',{}],
+ 'seeed-xiao-grove--logger-hat':['seeedLogger',{}],
+},{
+ seeedTallTouch:()=>elGroup(elRect(84,24,72,116,'#39404a',9)+elRect(87,21,66,116,'#121d27',8)+
+  elRect(91,26,58,106,'#172c3b',6)+seeedLabel(120,49,'1.47″ IPS')+seeedScreen()),
+ seeedRoundTouch:()=>elCircle(120,84,57,'#515860')+elCircle(120,80,57,'#111820')+
+  elCircle(120,80,49,'#203041')+elCircle(120,80,43,'none','#5bdab3',2)+
+  elPath('M98 66l22 14 15-26','#ecf4f9',3)+elCircle(120,80,4,'#fcbd72')+seeedLabel(120,105,'XIAO'),
+ seeedBase:o=>elGroup(elRect(41,38,158,88,'#222934',6)+elPads(49,50,7,8)+elPads(49,106,7,8)+
+  elRect(50,62,52,40,'#384049',3)+seeedLabel(76,86,'XIAO')+
+  (o.oled?elRect(110,61,76,47,'#0b1820',3)+wsText(120,90,'OLED',13,'#95e7ee')+
+   [111,151].map(x=>groveSocket(x,34)+groveSocket(x,107)).join(''):
+   [110,146].map(x=>[42,70,98].map(y=>groveSocket(x,y)).join('')).join(''))),
+ groveNfc:()=>elGroup(groveBoard(41,46,158,72)+groveSocket(172,70)+seeedChip(113,65)+
+  elPads(139,55,4,7)+elCircle(55,82,6,'#e7bb63')+seeedLabel(87,86,'PN532')),
+ groveInfrared:o=>elGroup(groveBoard(77,43,96,78)+groveSocket(107,40)+elPads(89,75,3,9)+
+  (o.emit?elPath('M117 91v22m15-22v22','#b0bac2',4)+elRect(112,104,25,34,'#7d9ec6',12)+
+   elRect(109,102,31,6,'#95bcd8',2)+elPath('M118 114v10','#d9e6ff',3):
+   elRect(104,90,42,35,'#151c25',4)+elCircle(125,109,13,'#2f3943')+elCircle(120,104,4,'#687481'))+
+  seeedLabel(145,80,o.emit?'TX':'RX'),22),
+ groveNavigation:()=>elGroup(groveBoard(45,52,150,60)+groveSocket(162,70)+elRect(83,57,50,50,'#b9bbba',3)+
+  elCircle(108,82,20,'#273440')+elCircle(108,82,12,'#586271')+elPath('M101 82h14m-7-7v14','#eceee7',2)+elPads(54,65,4,10,true),-18),
+ groveLine:()=>elGroup(groveBoard(75,34,90,96)+elRect(88,45,64,30,'#172028',4)+
+  elCircle(104,60,10,'#566779')+elCircle(136,60,10,'#13171d','#697b86')+seeedChip(107,78)+seeedLabel(120,120,'Line Finder')),
+ groveProbe:()=>elGroup(elPath('M35 82l17-21h147v42H52Z','#133e5b',2,'#205987')+
+  elPath('M51 82l7-13h79v26H58Z','#a7c5d0',1.4)+elPath('M143 61v42','#eee',2)+
+  groveSocket(174,70)+seeedLabel(100,85,'Grove'),-22),
+ groveAdc:()=>elGroup(groveBoard(43,47,154,72)+groveSocket(38,75)+groveSocket(169,75)+
+  [0,1,2,3,4,5].map(i=>elRect(71+i*16,42,16,25,'#5aae84',2)+elCircle(79+i*16,52,5,'#c6d0d1')+
+   elPath('M'+(76+i*16)+' 55l6-6')).join('')+seeedChip(107,71)+seeedLabel(120,111,'ADS1115')),
+ seeedRod:()=>elGroup(elRect(44,75,151,14,'#2a333e',7)+elRect(154,71,39,22,'#343d47',5)+
+  elPath('M51 79h91','#64707c',2)+elPath('M163 73v18m7-18v18m7-18v18','#1d2733',2),-31),
+ seeedLogger:()=>elGroup(elRect(65,38,110,88,'#243742',6)+elPads(76,44,7,13)+elPads(76,112,7,13)+
+  seeedChip(83,62)+seeedLabel(120,104,'Logger HAT')+elCircle(142,76,13,'#c9d6db')+
+  elPath('M142 67v9l7 4','#405362',2)),
+});
+
 // ---- site/art/arduino-starter-kit-uno-r3.mjs
 // Arduino Starter Kit — UNO R3: illustration profiles (item ID -> [drawing, options]) and the drawings only it uses.
 // Arduino kit identification references; source/limits: component illustration-reference-2026-11-20.json.

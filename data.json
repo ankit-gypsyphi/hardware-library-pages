@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-03",
-  "familyCount": 47,
+  "asOf": "2026-12-18",
+  "familyCount": 48,
   "components": [
     {
       "id": "xiao-esp32s3-seeed",
@@ -11,15 +11,17 @@
         "Wi-Fi + BLE",
         "USB-C",
         "Robocraze",
+        "Seeed Studio",
         "Brand: Seeed Studio"
       ],
       "specs": {
         "Processor": "ESP32-S3R8",
         "Flash": "8 MB",
         "PSRAM": "8 MB",
-        "Footprint": "21 × 17.8 mm"
+        "Footprint": "21 × 17.8 mm",
+        "Three-board pack SKU": "102010573"
       },
-      "note": "Recorded balance includes installed or reserved units. This is the regular board, separate from the Plus and Sense variants.",
+      "note": "The direct Seeed three-pack was delivered on 4 December 2026. Recorded stock includes installed or reserved boards. Plus and Sense variants are separate.",
       "links": [
         {
           "title": "Seeed getting started",
@@ -29,7 +31,7 @@
       "specEvidence": {},
       "catalogueId": "xiao-esp32s3-seeed",
       "status": "recorded",
-      "remaining": 3,
+      "remaining": 6,
       "available": null,
       "quantityBasis": "recorded",
       "incoming": null,
@@ -74,6 +76,16 @@
           "sha256": "49dfbb6d873c52990b4985e0533ec04c811b3d180eb266bd476ca013e75b714d"
         },
         {
+          "title": "Seeed XIAO ESP32-S3 (3PCS) datasheet · SKU 102010573",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/102010573.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "7ceb4f1a016478c9de61ac4780a7ef2a42691025111914a0623414a37eda8bd6"
+        },
+        {
           "title": "Seeed XIAO ESP32-S3 series board datasheet · see matching model column",
           "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
           "kind": "Datasheet",
@@ -86,6 +98,12 @@
         {
           "title": "Robocraze",
           "url": "https://robocraze.com/products/seeed-studio-xiao-esp32-s3-development-board-supports-wi-fi-bluetooth-5-0?variant=47775391645920",
+          "kind": "original",
+          "note": ""
+        },
+        {
+          "title": "Seeed Studio · 3PCS",
+          "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-3PCS-p-5919.html",
           "kind": "original",
           "note": ""
         }
@@ -4254,17 +4272,17 @@
       "specs": {
         "Order unit": "10 mL syringe",
         "Ordered selection": "KEK 558 10ML 1pcs",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--kek-nc558-10ml",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4290,17 +4308,17 @@
       "specs": {
         "Order unit": "box",
         "Ordered selection": "SH 1.0mm",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--sh-1mm-assortment",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4326,17 +4344,17 @@
       "specs": {
         "Order unit": "48 × 34 cm mat",
         "Ordered selection": "TE-508 48CMX34CM",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--te508-mat",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [
@@ -4369,17 +4387,17 @@
       "specs": {
         "Order unit": "5 m length",
         "Ordered selection": "Grey 5M",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--ptfe-grey-5m",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4404,17 +4422,17 @@
       ],
       "specs": {
         "Order unit": "order unit",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--gh125-crimp",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4440,17 +4458,17 @@
       "specs": {
         "Order unit": "bit",
         "Ordered selection": "PH2 4mm Rod, 1Pcs",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--ph2-4mm",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4476,17 +4494,17 @@
       "specs": {
         "Order unit": "bit",
         "Ordered selection": "PH1 3mm Rod, 1pcs",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--uxcell-ph1-3mm",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4512,17 +4530,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "RL-440, China Mainla...",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--relife-rl440",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [
@@ -4555,17 +4573,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "GRAY, China Mainland",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--jcd-wireless-soldering",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4591,17 +4609,17 @@
       "specs": {
         "Order unit": "85 g tube",
         "Ordered selection": "21030  85G",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--super-lube-21030",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [
@@ -4634,17 +4652,17 @@
       "specs": {
         "Order unit": "kit",
         "Ordered selection": "3 x 40pin Ribbon Kit...",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--dupont-3x40-ribbon",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -4670,17 +4688,17 @@
       "specs": {
         "Order unit": "set",
         "Ordered selection": "RB1000YW X 10PCS MIX",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "aliexpress-prototyping-stock--rb1000yw-deburring",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/aliexpress-prototyping-stock/README.md",
       "productLinks": [],
@@ -10606,17 +10624,17 @@
       ],
       "specs": {
         "Order unit": "70-piece box",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "input-controls--micro-slide-switch-box-70",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/input-controls/README.md",
       "productLinks": [],
@@ -14717,17 +14735,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "All Series",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--lubricant-oil",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -14760,17 +14778,17 @@
       "specs": {
         "Order unit": "adapter",
         "Ordered selection": "X2D/P2S/X1/P1/A2L",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--4-in-1-ptfe-adapter",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -14803,17 +14821,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "All Series",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--lubricant-grease",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -14846,17 +14864,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "X2D (Right)",
-        "Incoming quantity": "2"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--x2d-right-cutter",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 2,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 2,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -14889,17 +14907,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "X2D (Left)",
-        "Incoming quantity": "2"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--x2d-left-cutter",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 2,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 2,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -14932,17 +14950,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "X2D",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--x2d-air-filter",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -14975,17 +14993,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "P2S/X2D",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--p2s-x2d-wiping-pad",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -15018,17 +15036,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "X2D",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--x2d-hotend-sock",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -15061,17 +15079,17 @@
       "specs": {
         "Order unit": "two-stick pack",
         "Ordered selection": "All Series / 2 pcs",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--glue-stick-2pc",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -15104,17 +15122,17 @@
       "specs": {
         "Order unit": "four-hotend kit",
         "Ordered selection": "X2D/P2S / 0.2 + 0.4 + 0.6 + 0.8 mm",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--x2d-p2s-hotends-kit",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -15147,17 +15165,17 @@
       "specs": {
         "Order unit": "switch",
         "Ordered selection": "X2D",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--x2d-filament-track-switch",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -15190,17 +15208,17 @@
       "specs": {
         "Order unit": "adapter",
         "Ordered selection": "Singapore / AMS 2 Pro",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--ams2-pro-sg-adapter",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -15233,17 +15251,17 @@
       "specs": {
         "Order unit": "order unit",
         "Ordered selection": "X2D",
-        "Incoming quantity": "1"
+        "Receipt": "Received"
       },
-      "note": "",
+      "note": "Owner confirmed receipt on 18 December 2026. Quantity follows the order. Physical count, availability and function are unverified.",
       "specEvidence": {},
       "id": "bambu-printer-accessories--x2d-nozzle-wiping-plate",
       "links": [],
-      "status": "incoming",
-      "remaining": null,
+      "status": "recorded",
+      "remaining": 1,
       "available": null,
-      "quantityBasis": "unreconciled",
-      "incoming": 1,
+      "quantityBasis": "recorded",
+      "incoming": null,
       "documents": [],
       "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bambu-printer-accessories/README.md",
       "productLinks": [
@@ -15264,6 +15282,1461 @@
           "subcategory": "Printer maintenance & spares"
         }
       ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "XIAO 1.47-inch IPS Touch Display (ESP32-S3)",
+      "category": "Displays",
+      "summary": "Integrated ESP32-S3 touch display assembly.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "100069905",
+        "Order unit": "assembly",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--ips-touch-147",
+      "links": [],
+      "status": "recorded",
+      "remaining": 3,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed XIAO 1.47-inch IPS Touch Display (ESP32-S3) datasheet · SKU 100069905",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/100069905.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "cb5bc8d5916be3c9436653d61a1adfe30da77f4126bc931a1e2c133d9f4e5fa6"
+        },
+        {
+          "title": "Seeed XIAO 1.47-inch IPS Touch Display (ESP32-S3) guide",
+          "url": "https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_esp32s3/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "83858f7f5c7cb548931bfd8b1176197536cb3c37f4bc6655fdeed6cab0221005"
+        },
+        {
+          "title": "Seeed XIAO 1.47-inch ESP32-S3 Plus display schematic",
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4"
+        },
+        {
+          "title": "Seeed XIAO 1.47-inch display KiCad schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120"
+        },
+        {
+          "title": "Seeed XIAO 1.47-inch display STEP assembly",
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "As-built dimensions and fit",
+          "date": "2026-12-18",
+          "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56"
+        },
+        {
+          "title": "HongXian 0145A002-T1I0131 panel datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/datasheet/1.47%20Inch%20Display%20Datasheet.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "listing",
+          "unverified": "Panel identity. Seeed links this 1.45-inch sheet for the 1.47-inch assembly.",
+          "date": "2026-12-18",
+          "sha256": "fdb39c91ec588f75f66dacd605d1efd0040f6f066cc05709e26d318009d5dc15"
+        },
+        {
+          "title": "Seeed XIAO 1.47-inch display hardware overview",
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/1-47-Inch-Touch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6996.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Display development boards",
+      "legacyCategory": "Displays",
+      "categoryPaths": [
+        {
+          "category": "Displays",
+          "subcategory": "Display development boards"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove Base for XIAO",
+      "category": "Controllers & computing",
+      "summary": "Grove base with battery management.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "103020312",
+        "Order unit": "board",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--grove-base",
+      "links": [],
+      "status": "recorded",
+      "remaining": 1,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove Base for XIAO datasheet · SKU 103020312",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/103020312.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "acadd35b29905d2f3e9b837ce953d035d0a3a2f7b3651ef75ec2e68d0e782171"
+        },
+        {
+          "title": "Seeed Grove Base for XIAO guide",
+          "url": "https://wiki.seeedstudio.com/Grove-Shield-for-Seeeduino-XIAO-embedded-battery-management-chip/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "6ef40f666bd44e9124957ad1dadb153ac13343e84d2c9d686c9683c11d70f594"
+        },
+        {
+          "title": "Seeed Grove Base for XIAO v1.2 schematic",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Shield-for-Seeeduino-XIAO/res/Grove_Shield_for_Seeeduino_XIAO_v1.0_SCH.pdf",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Board revision. The URL says v1.0 but the drawing identifies v1.2 and BQ24070.",
+          "date": "2026-12-18",
+          "sha256": "e978450f5115e762be24e84ba95d1bd12fe1a8a582a76ad8a7298a7dd3a28cf1"
+        },
+        {
+          "title": "Seeed Grove Base for XIAO v1.2 KiCad schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Shield-for-Seeeduino-XIAO/res/Grove_Shield_for_Seeeduino_XIAO_v1.2_KiCad_SCH_PCB.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "83887ef4b81032a5c94f67195cb96b95950e6d519fbfbb718729033bee93189f"
+        },
+        {
+          "title": "Seeed Grove Base for XIAO pinout",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Shield-for-Seeeduino-XIAO/img/pinout.png",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "32932e35556f8d69a71012fae9d4d51605479340408988814bfd522009ed659e"
+        },
+        {
+          "title": "Seeed Grove Base for XIAO hardware overview",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Shield-for-Seeeduino-XIAO/img/hardware-overview.png",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "4a792ac0cfe68d36005fb3f6a3e81df3a7792ebc36059e6616af3e586f4489d5"
+        },
+        {
+          "title": "Texas Instruments BQ24070 charger datasheet",
+          "url": "https://www.ti.com/lit/ds/symlink/bq24070.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Board revision and charger marking. Applies to the v1.2 design.",
+          "date": "2026-12-18",
+          "sha256": "d9eab5d5dce8b921fce0a09eabc5ddb0775339fd3a96c3ec920ae11dc8fce316"
+        },
+        {
+          "title": "ETA3410 step-down converter datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Shield-for-Seeeduino-XIAO/res/ETA3410.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "02b94963111661a9d17341604ad24f08abde05b9a17a57eac94212445f360c38"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-Shield-for-Seeeduino-XIAO-p-4621.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Expansion boards",
+      "legacyCategory": "Controllers & computing",
+      "categoryPaths": [
+        {
+          "category": "Controllers & computing",
+          "subcategory": "Expansion boards"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "XIAO Expansion Board with Grove OLED",
+      "category": "Controllers & computing",
+      "summary": "OLED expansion board with I²C, UART and analog/digital connections.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "103030356",
+        "Order unit": "board",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--oled-expansion",
+      "links": [],
+      "status": "recorded",
+      "remaining": 1,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed XIAO Expansion Board with Grove OLED datasheet · SKU 103030356",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/103030356.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "e600c7da52b47c979eb99cd52cb4f35a4b1c694b89271ceb2bebaf3000257d53"
+        },
+        {
+          "title": "Seeed XIAO Expansion Board with Grove OLED guide",
+          "url": "https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "77df749aac63e1ce6ee72b6374b1f575f6b7480e8f342399e0657440edec28cc"
+        },
+        {
+          "title": "ETA3410 step-down converter datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Shield-for-Seeeduino-XIAO/res/ETA3410.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "02b94963111661a9d17341604ad24f08abde05b9a17a57eac94212445f360c38"
+        },
+        {
+          "title": "ETA6003 charger datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/ETA6003.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Charger marking. Applies to the OLED expansion board v1.0 and Round Display v1.0. The Round Display v1.1 drawing specifies ETA4054S2F.",
+          "date": "2026-12-18",
+          "sha256": "28c2ddd0c7362a0bbf7897acb25b2895b00c329c4c18092abffd10df6b825cba"
+        },
+        {
+          "title": "NXP PCF8563 real-time clock datasheet rev. 10",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/PCF8563T.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "18cc12a1853557e2d3ea91cfcfafcb5a0752e25ec5a112b69f4f46965cfbd5f2"
+        },
+        {
+          "title": "ETA1038 boost converter datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/ETA1038.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "b9e0058a6b81eb09f54f2f38368cb9dd49962b1543d641b942da7cd8adc0f5ba"
+        },
+        {
+          "title": "Seeed XIAO OLED expansion board v1.0 schematic",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/Seeeduino%20XIAO%20Expansion%20board_v1.0_SCH_200824.pdf",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "70a40e3b476af288802bbe3ebe8024e1124efd72519acd5f02b0c03632c40d20"
+        },
+        {
+          "title": "Seeed XIAO OLED expansion board v1.0 EAGLE schematic",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/Seeeduino%20XIAO%20Expansion%20board_v1.0_200824.sch",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "fc6bf93158a52bff8a40931dc66c87ea4604af386d601e9e9b133b71b4849666"
+        },
+        {
+          "title": "Seeed XIAO OLED expansion board v1.0 EAGLE PCB layout",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/Seeeduino%20XIAO%20Expansion%20board_v1.0_200824.brd",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "fa43130d0c58a59023a810174e4fb292ba2bf427ae24feb0da012a544de13e3f"
+        },
+        {
+          "title": "Seeed XIAO OLED expansion board front",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/2222222222222222222222222222221.jpg",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "2fb2b2c6ce7f51f89104f30d2a5ff849c139443c3fd16d93413cd6e57165a1fd"
+        },
+        {
+          "title": "Seeed XIAO OLED expansion board back",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/1111111111111111111111110.jpg",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "1f8adb0a0a6027fecc22ce9be46ca2661848d805b95ab96dcef206c4d29ef67d"
+        },
+        {
+          "title": "Seeed XIAO OLED expansion board pinout",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/Update_pic/pinpinpin4.jpg",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "daa59ba0e33be1629b30893f0e2302899bcf44897f76bf35cfaae3ba18567d2a"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Seeeduino-XIAO-Expansion-board-p-4746.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Expansion boards",
+      "legacyCategory": "Controllers & computing",
+      "categoryPaths": [
+        {
+          "category": "Controllers & computing",
+          "subcategory": "Expansion boards"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove NFC (PN532)",
+      "category": "Sensors & input",
+      "summary": "PN532 contactless communication over I²C or UART.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "113020006",
+        "Order unit": "module",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--pn532",
+      "links": [],
+      "status": "recorded",
+      "remaining": 2,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove NFC (PN532) datasheet · SKU 113020006",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/113020006.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "b6525d9d9f35cf732c9c80dc8dc53009e32281698bd201431c3c3fc76100e214"
+        },
+        {
+          "title": "Seeed Grove NFC (PN532) guide",
+          "url": "https://wiki.seeedstudio.com/Grove_NFC/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "d667ec203d00564148671d81050c8b6df511cc9b6aab1e4814ce4edc4e39c854"
+        },
+        {
+          "title": "Seeed Grove NFC v1.0 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-NFC/res/Grove-NFC.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "ec03579696ab89f02a52b8d8e16d02f1e5f05224dde44f6ebecec511f316fd13"
+        },
+        {
+          "title": "Seeed Grove NFC v1.0 interface selection pads",
+          "url": "https://files.seeedstudio.com/wiki/Grove-NFC/img/NFC_cutAndsolder.jpg",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "7bd9672e1a018e08887072029597665593dd2da8edaf3853bcfc6714dd7b385a"
+        },
+        {
+          "title": "Seeed Grove NFC v1.1 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-NFC/res/Grove-NFC_v1.1.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "89b7e4d08f5bb853eb865b322c1e780b244a58a0509766930a1c65ee3b178076"
+        },
+        {
+          "title": "Seeed Grove NFC v1.1 interface selection pads",
+          "url": "https://files.seeedstudio.com/wiki/Grove-NFC/img/v1.1%20hardware%20connection.png",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "59ac613b01570438d4938ac6ef3f74568ff1baf848cc36b97992d4cb14d66050"
+        },
+        {
+          "title": "NXP PN532/C1 NFC controller datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Grove-NFC/res/PN532.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "f7b394b0cbaf9f882e7f681064e40977efc7e93de678836427a22b7068aa7a03"
+        },
+        {
+          "title": "NXP PN532 user manual UM0701-02",
+          "url": "https://www.nxp.com/docs/en/user-guide/141520.pdf",
+          "kind": "Manual",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "1826ce9f8e55ff43a8178fdd644a47c136160fc08cec16f38065796b0c27dd6f"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-NFC.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "NFC readers",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "NFC readers"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove Infrared Receiver",
+      "category": "Sensors & input",
+      "summary": "Receives infrared signals.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "101020016",
+        "Order unit": "module",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--ir-receiver",
+      "links": [],
+      "status": "recorded",
+      "remaining": 2,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove Infrared Receiver datasheet · SKU 101020016",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/101020016.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "a92e150960e99724d6fe41da7fed2bd51a958209d778cf86e54ee96885a6ba6b"
+        },
+        {
+          "title": "Seeed Grove Infrared Receiver guide",
+          "url": "https://wiki.seeedstudio.com/Grove-Infrared_Receiver/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "338e0558edf27d669925f1ba600422baf151edea34063987ed1c606b8379b383"
+        },
+        {
+          "title": "Seeed Grove Infrared Receiver v1.0 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Infrared_Receiver/res/Grove-Infrared_Receiver_eagle_files.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "5f021bb8e6cfb7de09a9c6596199c0495f40bd69829bd48a6ade82e1ceb12120"
+        },
+        {
+          "title": "Vishay TSOP382 and TSOP384 IR receiver datasheet",
+          "url": "https://www.vishay.com/docs/82491/tsop382.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "5f81c36aa02e9901e51c749d03aee75a23a29b8195b30bf1cba95f536c865074"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-Infrared-Receiver.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Infrared modules",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "Infrared modules"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove 5-Way Switch",
+      "category": "Sensors & input",
+      "summary": "Five-way navigation switch.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "111020048",
+        "Order unit": "switch",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--five-way",
+      "links": [],
+      "status": "recorded",
+      "remaining": 2,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove 5-Way Switch datasheet · SKU 111020048",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/111020048.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "326dd47e061c11754ae5d4a55410cbefdd18070078a6968938eb18311528edaf"
+        },
+        {
+          "title": "Seeed Grove 5-Way Switch guide",
+          "url": "https://wiki.seeedstudio.com/Grove-5-Way_Switch/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "6d6c7b7d6cb1f507db1faf8c070ed95ea53f0901f3bf23bbc19d9782f7964edb"
+        },
+        {
+          "title": "Seeed Grove 5-Way Switch EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-5-Way_Switch/res/Grove-5-Way_Switch.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "3591345b2099c59f2d70592e4318b4d6e4415863976e65674eb4f32144f06050"
+        },
+        {
+          "title": "Seeed Grove 5-Way Switch front pin map",
+          "url": "https://files.seeedstudio.com/wiki/Grove-5-Way_Switch/img/pin_map.jpg",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "7164a4d56191f6644843072cf305b52e229a6d8497ff366b48f2cf61cdd0399f"
+        },
+        {
+          "title": "Seeed Grove 5-Way Switch back pin map",
+          "url": "https://files.seeedstudio.com/wiki/Grove-5-Way_Switch/img/pin_map_back.jpg",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "3b98647f373fb5f64ff1ef1e45dc6400eea051af3f85097d3478bf72ebd0a1d5"
+        },
+        {
+          "title": "STMicroelectronics STM32F030 MCU datasheet",
+          "url": "https://www.st.com/resource/en/datasheet/stm32f030f4.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "f8039b4a4746829275f62d9d4955a29753a668ae3664ef34a18f14360c199d41"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-5-Way-Switch.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Buttons & encoders",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "Buttons & encoders"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove Line Finder v1.1",
+      "category": "Sensors & input",
+      "summary": "Optical line detection module, revision 1.1.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "101020172",
+        "Order unit": "module",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--line-finder",
+      "links": [],
+      "status": "recorded",
+      "remaining": 1,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove Line Finder v1.1 datasheet · SKU 101020172",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/101020172.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "7c650f4e3d4f15f48e2be944825f6d86fb09d691255d7d15d64df21d32139890"
+        },
+        {
+          "title": "Seeed Grove Line Finder v1.1 guide",
+          "url": "https://wiki.seeedstudio.com/Grove-Line_Finder/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "0266d497da487d74287bc31e145f2ee1fc28824119b72926153ceb7094e8bdcb"
+        },
+        {
+          "title": "Seeed Grove Line Finder v1.1 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove_Line_Finder/res/202000932_Grove%20-%20Line%20Finder%20v1.1.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "d94604f7136e83077afad19fba302cfc23c25df7acfc2e6aa0cde5feec7274a9"
+        },
+        {
+          "title": "Texas Instruments LMV358 amplifier datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Grove_Line_Finder/res/Lmv358.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "ef73c9d763a949dfe22bd88d92e2497f66c836ece2d94c6799fe4a50bb494c52"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-Line-Finder-v1-1.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Optical sensors",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "Optical sensors"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove Infrared Emitter",
+      "category": "Sensors & input",
+      "summary": "Transmits infrared signals.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "101020026",
+        "Order unit": "module",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--ir-emitter",
+      "links": [],
+      "status": "recorded",
+      "remaining": 2,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove Infrared Emitter datasheet · SKU 101020026",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/101020026.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "e22dc5788ceee0996c71bd1567a60aaf19caca7cda47ecdf892f45b6653a54ec"
+        },
+        {
+          "title": "Seeed Grove Infrared Emitter guide",
+          "url": "https://wiki.seeedstudio.com/Grove-Infrared_Emitter/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "f1e1303e8a3c1711b8dcda2a1fc9ea624cd096c7d3776eaa4cf835d8b35e550a"
+        },
+        {
+          "title": "Seeed Grove Infrared Emitter v1.1 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Infrared_Emitter/res/Grove-Infrared_Emitter_eagle_files.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "692a89710773e40d193236fca9db37338f1e2b3d0b2564edabc0941b831d5dc9"
+        },
+        {
+          "title": "Vishay TSAL6200 infrared emitter datasheet",
+          "url": "https://www.vishay.com/docs/81010/tsal6200.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "a891a00a4cfd187f145b1ae36ddb40cff74891b872628f9efdbc59daa4ec4f8c"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-Infrared-Emitter.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Infrared modules",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "Infrared modules"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove Capacitive Soil Moisture Sensor",
+      "category": "Sensors & input",
+      "summary": "Corrosion-resistant capacitive probe.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "101020614",
+        "Order unit": "sensor",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--soil-moisture",
+      "links": [],
+      "status": "recorded",
+      "remaining": 1,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove Capacitive Soil Moisture Sensor datasheet · SKU 101020614",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/101020614.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "214a9664e483e644517dfb3b059b0cc6650a89b3e88ea219b2aaf7ee18ff1aba"
+        },
+        {
+          "title": "Seeed Grove Capacitive Soil Moisture Sensor guide",
+          "url": "https://wiki.seeedstudio.com/Grove-Capacitive_Moisture_Sensor-Corrosion-Resistant/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "7e9fadb6cdbd64c6a43080b65af723ee53fc15de694baefc84d38d823656461a"
+        },
+        {
+          "title": "Seeed Grove Capacitive Soil Moisture Sensor EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Capacitive_Moisture_Sensor_Corrosion_Resistant/res/Grove-Capacitive%20Moisture%20Sensor%20(Corrosion%20Resistant).zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "929c51d21e6d606349ab9551f0cdfd5a08ea0a0028b99ad02ee40486d88723c6"
+        },
+        {
+          "title": "Texas Instruments NE555 timer datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Capacitive_Moisture_Sensor_Corrosion_Resistant/res/NE555DR.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "e00d0759f36cf97cf14217cd7bf505a9860b805339b8f12adf7e512581c2d885"
+        },
+        {
+          "title": "Seeed Grove capacitive soil moisture sensor manual",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Capacitive_Moisture_Sensor_Corrosion_Resistant/res/soil_sensor.pdf",
+          "kind": "Manual",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "d9d4840848d58e6a974ea1ece834eb70aa2d237712659bcb47463b99436d8bd6"
+        },
+        {
+          "title": "Seeed Grove capacitive soil moisture sensor pinout",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Capacitive_Moisture_Sensor_Corrosion_Resistant/img/pin_out.jpg",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "2ed483116b8f1a7011052c9f7a3d3f715f8e02a2f3aa37307bc3df1bfb3fa251"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-Capacitive-Moisture-Sensor-Corrosion-Resistant-p-2580.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Soil moisture",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "Soil moisture"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Grove 4-Channel 16-bit ADC (ADS1115)",
+      "category": "Sensors & input",
+      "summary": "Four analog inputs and programmable gain.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "109020041",
+        "Order unit": "module",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--ads1115",
+      "links": [],
+      "status": "recorded",
+      "remaining": 1,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Grove 4-Channel 16-bit ADC (ADS1115) datasheet · SKU 109020041",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/109020041.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "7d7d4e29767893c27867796479758cfb3630977f9ecb07519cb21da6c942aa3b"
+        },
+        {
+          "title": "Seeed Grove 4-Channel 16-bit ADC (ADS1115) guide",
+          "url": "https://wiki.seeedstudio.com/Grove-16-bit-ADC-ADS1115/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "58a858c2ef773e523abd2c99378b54bc2a51b6dbfa2764a6352a2b85bca37671"
+        },
+        {
+          "title": "Seeed Grove ADS1115 v1.0 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/Grove-16bit-ADC-ADS1115/Grove-ADS1115.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "6e41e37bbd70cb65cafe3458fe17573bd96d3f9d56fdbceb9c8f775d6bbb5fd1"
+        },
+        {
+          "title": "Texas Instruments ADS1115 ADC datasheet rev. E",
+          "url": "https://www.ti.com/lit/ds/symlink/ads1115.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "eefff4d412ce2dcd7e659f47238edc9b2fa02e5971f2625af730502033701834"
+        },
+        {
+          "title": "Seeed Grove ADS1115 connector and address map",
+          "url": "https://files.seeedstudio.com/wiki/Grove-16bit-ADC-ADS1115/ADS1115-HW.png",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "3e2d0e2a9d36ea031ec79c6b87b2f887a8a246b1245e6b01a12465d2836935c8"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/Grove-ADS1115-16-bit-ADC-p-4599.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Analog-to-digital converters",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "Analog-to-digital converters"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "Round Display for XIAO",
+      "category": "Displays",
+      "summary": "1.28-inch round touch display for XIAO.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "104030087",
+        "Order unit": "display",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--round-display",
+      "links": [],
+      "status": "recorded",
+      "remaining": 2,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed Round Display for XIAO datasheet · SKU 104030087",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/104030087.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "167845967a496b0fe79ec27ebf4735c7bffe5d964c07d91379ed957e6b6ab9f7"
+        },
+        {
+          "title": "Seeed Round Display for XIAO guide",
+          "url": "https://wiki.seeedstudio.com/get_start_round_display/",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "0abb3d53ff75a125f9988b6226626798bfb611975192ff0cb8cf93a6e0efe5d5"
+        },
+        {
+          "title": "ETA3410 step-down converter datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Grove-Shield-for-Seeeduino-XIAO/res/ETA3410.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "02b94963111661a9d17341604ad24f08abde05b9a17a57eac94212445f360c38"
+        },
+        {
+          "title": "ETA6003 charger datasheet",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/ETA6003.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Charger marking. Applies to the OLED expansion board v1.0 and Round Display v1.0. The Round Display v1.1 drawing specifies ETA4054S2F.",
+          "date": "2026-12-18",
+          "sha256": "28c2ddd0c7362a0bbf7897acb25b2895b00c329c4c18092abffd10df6b825cba"
+        },
+        {
+          "title": "NXP PCF8563 real-time clock datasheet rev. 10",
+          "url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/PCF8563T.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "18cc12a1853557e2d3ea91cfcfafcb5a0752e25ec5a112b69f4f46965cfbd5f2"
+        },
+        {
+          "title": "Seeed Round Display v1.0 pinout",
+          "url": "https://files.seeedstudio.com/wiki/round_display_for_xiao/round-pinout.png",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "f3178ff5624b8f0cac8013595685a04f33e2978e4d6b2f9628810fa2e6cc8271"
+        },
+        {
+          "title": "Seeed Round Display v1.0 schematic",
+          "url": "https://files.seeedstudio.com/wiki/round_display_for_xiao/SeeedStudio_Round_Display_for_XIAO_v1.0_SCH_230308.pdf",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "550d5f3761299e4906f14b1c8daede78f7ae06f4beb509def1fd2dad2ac00cba"
+        },
+        {
+          "title": "Seeed Round Display v1.0 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/round_display_for_xiao/SeeedStudio_Round_Display_for_XIAO_v1.0_SCH&PCB_230308.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "798177b2f194dfc361063bb2303a32555349091b856ee4e1ada1467703694389"
+        },
+        {
+          "title": "Seeed Round Display v1.1 pinout",
+          "url": "https://files.seeedstudio.com/wiki/round_display_for_xiao/round-display-v1.1-pinout.png",
+          "kind": "Pinout",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "ec5de043a4e020889b3c41eddc21b9055d864633e4488b9bac9426e0e182d819"
+        },
+        {
+          "title": "Seeed Round Display v1.1 schematic",
+          "url": "https://files.seeedstudio.com/wiki/round_display_for_xiao/SeeedStudio_Round_Display_for_XIAO_v1.1_SCH_230407.pdf",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "88df78fee6edde2347e978cb560135fa6640b78fe6328d066f9b318f00c8cb07"
+        },
+        {
+          "title": "Seeed Round Display v1.1 EAGLE schematic and PCB",
+          "url": "https://files.seeedstudio.com/wiki/round_display_for_xiao/SeeedStudio_Round_Display_for_XIAO_v1.1_SCH&PCB_230407.zip",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "646ba5b922cbc686e8278a3a05a66cf2a9e1f2132a9b4433ae94a4e41a66cbe4"
+        },
+        {
+          "title": "GJX0128A4-15HY round LCD and touch panel specifications",
+          "url": "https://files.seeedstudio.com/wiki/round_display_for_xiao/GJX0128A4-15HY_Datasheet.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "listing",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "a0ab38a76ad639f7e074b96e012da826530ae98724b2f548fa27450a0672cb8d"
+        },
+        {
+          "title": "ETA4054 linear charger datasheet v2.7",
+          "url": "https://www.eta-semi.com/wp-content/uploads/2022/03/ETA4054-_V2.7.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Board revision and charger marking. Applies to Round Display v1.1.",
+          "date": "2026-12-18",
+          "sha256": "1880c32024554c0d5f12d1f3597b1d58a74800446a2fe8a715435a394f562e59"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/1-28-Round-Touch-Display-for-Seeed-Studio-XIAO-ESP32.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "LCD & TFT panels",
+      "legacyCategory": "Displays",
+      "categoryPaths": [
+        {
+          "category": "Displays",
+          "subcategory": "LCD & TFT panels"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "2.4 GHz Rod Antenna for XIAO",
+      "category": "Controllers & computing",
+      "summary": "Rod antenna for the XIAO series.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "103990623",
+        "Order unit": "antenna",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--rod-antenna",
+      "links": [],
+      "status": "recorded",
+      "remaining": 2,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed 2.4 GHz Rod Antenna for XIAO datasheet · SKU 103990623",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/103990623.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "99c5a74ad7a07230abe74f95fa2b58be763b2c2ad0e64b134d05d34bc887a727"
+        },
+        {
+          "title": "MyAntenna 2.81 dBi rod antenna RF datasheet and housing drawing",
+          "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/antenna/Antenna_Datasheet.pdf",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Supplied connector variant and adapter cable",
+          "date": "2026-12-18",
+          "sha256": "cc3bdb5e721f012b134a7f9d373a71f611806e66b61a7a36a567642afbc67725"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/2-4GHz-2-81dBi-Antenna-for-XIAO-ESP32C3-p-5475.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Antennas",
+      "legacyCategory": "Controllers & computing",
+      "categoryPaths": [
+        {
+          "category": "Controllers & computing",
+          "subcategory": "Antennas"
+        }
+      ]
+    },
+    {
+      "catalogueId": "seeed-xiao-grove",
+      "name": "XIAO Logger HAT",
+      "category": "Sensors & input",
+      "summary": "Temperature, humidity and light sensing with RTC and battery voltage monitoring.",
+      "tags": [
+        "Seeed Studio",
+        "Brand: Seeed Studio"
+      ],
+      "specs": {
+        "Seeed SKU": "114993446",
+        "Order unit": "module",
+        "Receipt": "Received"
+      },
+      "note": "Delivered on 4 December 2026. Physical count, availability and function are unverified.",
+      "specEvidence": {},
+      "id": "seeed-xiao-grove--logger-hat",
+      "links": [],
+      "status": "recorded",
+      "remaining": 2,
+      "available": null,
+      "quantityBasis": "recorded",
+      "incoming": null,
+      "documents": [
+        {
+          "title": "Seeed XIAO Logger HAT datasheet · SKU 114993446",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/114993446.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "6a10aaf883741991250022f39169df6a962c18664f1fa1f92ec85d5449dd7c10"
+        },
+        {
+          "title": "XIAO Logger HAT designer guide and pinout",
+          "url": "https://github.com/potblitd/XIAO-log",
+          "kind": "Guide",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "fb667cafafaaf1e69d5d5d216c805b192abf3c0669b04ba6131a2c1a2749eab3"
+        },
+        {
+          "title": "XIAO Logger HAT V3 schematic",
+          "url": "https://raw.githubusercontent.com/potblitd/XIAO-log/main/hardware/V3/XIAO-HAT-3%20schematics.PDF",
+          "kind": "Schematic",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "95b081f1ad86f0f6aa76d299767a2d1f65d841fb4a418cbe79ae5f94235a6451"
+        },
+        {
+          "title": "XIAO Logger HAT V3 PCB layout",
+          "url": "https://raw.githubusercontent.com/potblitd/XIAO-log/main/hardware/V3/XIAO-HAT-3%20layout.PDF",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "1080213a36ad6bc902625935c84601c01add048a74b8af95274c99e08a3db665"
+        },
+        {
+          "title": "XIAO Logger HAT V3 Gerber, drill and placement files",
+          "url": "https://raw.githubusercontent.com/potblitd/XIAO-log/main/hardware/V3/2024-09%20XIAO-HAT-3.zip",
+          "kind": "Drawing",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision",
+          "date": "2026-12-18",
+          "sha256": "f8508a82a2c56626a14bd9a49dba51bc0474f6c9962133cc1cfcb785efcf1cb2"
+        },
+        {
+          "title": "NXP PCF8563 real-time clock datasheet rev. 11.1",
+          "url": "https://www.nxp.com/docs/en/data-sheet/PCF8563.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical board revision and component markings",
+          "date": "2026-12-18",
+          "sha256": "2ed5d1b0a1051d0e81399417c4ff0ced0658fa36e13c0487670f9cb6dfb4f1d4"
+        },
+        {
+          "title": "Sensirion SHT4x humidity and temperature datasheet v7.3",
+          "url": "https://sensirion.com/media/documents/33FD6951/6A7C10A0/HT_DS_Datasheet_SHT4x_V7.3.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical sensor marking",
+          "date": "2026-12-18",
+          "sha256": "8db4a43f17149b76811cfb504caaeca4ef844ddc710cb9b45905c51c7ddfe3c2"
+        },
+        {
+          "title": "ROHM BH1750FVI light sensor datasheet",
+          "url": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/bh1750-gy302-lux/bh1750fvi_datasheet_rohm.pdf",
+          "kind": "Datasheet",
+          "scope": "component",
+          "confidence": "schematic",
+          "unverified": "Physical sensor marking. The archived PDF requires private library access.",
+          "date": "2026-12-18",
+          "sha256": "aa7dfcb9f97a0a3a9e7298fd17a69f1a587188ac96a78d1a95d1849cae10b80c"
+        }
+      ],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [
+        {
+          "title": "Seeed Studio",
+          "url": "https://www.seeedstudio.com/XIAO-LOG-p-6341.html",
+          "kind": "original",
+          "note": ""
+        }
+      ],
+      "purchaseSource": null,
+      "contents": null,
+      "subcategory": "Temperature & humidity",
+      "legacyCategory": "Sensors & input",
+      "categoryPaths": [
+        {
+          "category": "Sensors & input",
+          "subcategory": "Temperature & humidity"
+        }
+      ]
     }
   ],
   "families": [
@@ -15276,15 +16749,17 @@
         "Wi-Fi + BLE",
         "USB-C",
         "Robocraze",
+        "Seeed Studio",
         "Brand: Seeed Studio"
       ],
       "specs": {
         "Processor": "ESP32-S3R8",
         "Flash": "8 MB",
         "PSRAM": "8 MB",
-        "Footprint": "21 × 17.8 mm"
+        "Footprint": "21 × 17.8 mm",
+        "Three-board pack SKU": "102010573"
       },
-      "note": "Recorded balance includes installed or reserved units. This is the regular board, separate from the Plus and Sense variants.",
+      "note": "The direct Seeed three-pack was delivered on 4 December 2026. Recorded stock includes installed or reserved boards. Plus and Sense variants are separate.",
       "links": [
         {
           "title": "Seeed getting started",
@@ -15294,7 +16769,7 @@
       "specEvidence": {},
       "catalogueId": "xiao-esp32s3-seeed",
       "status": "recorded",
-      "remaining": 3,
+      "remaining": 6,
       "available": null,
       "quantityBasis": "recorded",
       "incoming": null,
@@ -15339,6 +16814,16 @@
           "sha256": "49dfbb6d873c52990b4985e0533ec04c811b3d180eb266bd476ca013e75b714d"
         },
         {
+          "title": "Seeed XIAO ESP32-S3 (3PCS) datasheet · SKU 102010573",
+          "url": "https://files.seeedstudio.com/Bazaar/product_pdf/102010573.pdf",
+          "kind": "Datasheet",
+          "scope": "product",
+          "confidence": "listing",
+          "unverified": "Physical revision and supplied accessories",
+          "date": "2026-12-18",
+          "sha256": "7ceb4f1a016478c9de61ac4780a7ef2a42691025111914a0623414a37eda8bd6"
+        },
+        {
           "title": "Seeed XIAO ESP32-S3 series board datasheet · see matching model column",
           "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
           "kind": "Datasheet",
@@ -15351,6 +16836,12 @@
         {
           "title": "Robocraze",
           "url": "https://robocraze.com/products/seeed-studio-xiao-esp32-s3-development-board-supports-wi-fi-bluetooth-5-0?variant=47775391645920",
+          "kind": "original",
+          "note": ""
+        },
+        {
+          "title": "Seeed Studio · 3PCS",
+          "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-3PCS-p-5919.html",
           "kind": "original",
           "note": ""
         }
@@ -18659,6 +20150,76 @@
         }
       ],
       "subcategory": null
+    },
+    {
+      "id": "seeed-xiao-grove",
+      "name": "Seeed Studio XIAO accessories and Grove modules",
+      "category": "Mixed collection",
+      "summary": "Displays, expansion boards, antennas, sensors and interface modules.",
+      "tags": [],
+      "specs": {},
+      "note": "",
+      "links": [],
+      "specEvidence": {},
+      "catalogueId": "seeed-xiao-grove",
+      "status": "unreconciled",
+      "remaining": null,
+      "available": null,
+      "quantityBasis": "unreconciled",
+      "incoming": null,
+      "documents": [],
+      "recordUrl": "https://github.com/ankit-gypsyphi/hardware-library/blob/main/components/seeed-xiao-grove/README.md",
+      "productLinks": [],
+      "purchaseSource": null,
+      "contents": null,
+      "legacyCategory": "Accessories",
+      "categoryPaths": [
+        {
+          "category": "Displays",
+          "subcategory": "Display development boards"
+        },
+        {
+          "category": "Controllers & computing",
+          "subcategory": "Expansion boards"
+        },
+        {
+          "category": "Sensors & input",
+          "subcategory": "NFC readers"
+        },
+        {
+          "category": "Sensors & input",
+          "subcategory": "Infrared modules"
+        },
+        {
+          "category": "Sensors & input",
+          "subcategory": "Buttons & encoders"
+        },
+        {
+          "category": "Sensors & input",
+          "subcategory": "Optical sensors"
+        },
+        {
+          "category": "Sensors & input",
+          "subcategory": "Soil moisture"
+        },
+        {
+          "category": "Sensors & input",
+          "subcategory": "Analog-to-digital converters"
+        },
+        {
+          "category": "Displays",
+          "subcategory": "LCD & TFT panels"
+        },
+        {
+          "category": "Controllers & computing",
+          "subcategory": "Antennas"
+        },
+        {
+          "category": "Sensors & input",
+          "subcategory": "Temperature & humidity"
+        }
+      ],
+      "subcategory": null
     }
   ],
   "taxonomy": {
@@ -18671,7 +20232,8 @@
           "Programming adapters",
           "Antennas",
           "Storage & readers",
-          "Heat sinks"
+          "Heat sinks",
+          "Expansion boards"
         ]
       },
       {
@@ -18683,7 +20245,12 @@
           "Buttons & encoders",
           "Inertial sensors",
           "Slide switches",
-          "Microphones"
+          "Microphones",
+          "NFC readers",
+          "Infrared modules",
+          "Optical sensors",
+          "Soil moisture",
+          "Analog-to-digital converters"
         ]
       },
       {

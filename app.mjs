@@ -1,5 +1,5 @@
-import {filterComponents,stockLabel,csvExport,viewItems,resolveClassification,classificationLabel} from './catalogue.mjs?v=8445ab07447a';
-import {icon,artwork,categoryIcons,kitPartProfile,kitPartArtwork,kitScaleArtwork} from './art.mjs?v=8445ab07447a';
+import {filterComponents,stockLabel,csvExport,viewItems,resolveClassification,classificationLabel} from './catalogue.mjs?v=ae354e0bbf24';
+import {icon,artwork,categoryIcons,kitPartProfile,kitPartArtwork,kitScaleArtwork} from './art.mjs?v=ae354e0bbf24';
 const $=s=>document.querySelector(s);
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const hydrateIcons=(root=document)=>root.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
